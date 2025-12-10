@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garden Inn Hotel</title>
+  <style>
+    /* 🌸 General Styling */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      color: #333;
+    }
+
+    /* 🌺 Header */
+    header {
+      background: #4caf50;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    /* 🌼 Room Section */
+    .rooms {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .room {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .room:hover {
+      transform: translateY(-5px);
+    }
+
+    .room img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .room-info {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .room-info h3 {
+      color: #4caf50;
+      margin-bottom: 10px;
+    }
+
+    .room-info p {
+      margin: 5px 0;
+    }
+
+    .book-btn {
+      background: #ff6f61;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    .book-btn:hover {
+      background: #ff3b2e;
+    }
+
+    /* 🌷 Booking Form */
+    .booking-form {
+      background: white;
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    }
+
+    .booking-form h2 {
+      text-align: center;
+      color: #4caf50;
+      margin-bottom: 20px;
+    }
+
+    .booking-form label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .booking-form input, .booking-form select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    .submit-btn {
+      display: block;
+      width: 100%;
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 12px;
+      margin-top: 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: background 0.3s;
+    }
+
+    .submit-btn:hover {
+      background: #45a049;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #4caf50;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🌿 Garden Inn Hotel 🌺</header>
+
+  <!-- 🏨 Room Section -->
+  <section class="rooms">
+    <div class="room">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Deluxe Room">
+      <div class="room-info">
+        <h3>Deluxe Room</h3>
+        <p>$120 / Night</p>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+
+    <div class="room">
+      <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed" alt="Suite Room">
+      <div class="room-info">
+        <h3>Suite Room</h3>
+        <p>$180 / Night</p>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+
+    <div class="room">
+      <img src="https://images.unsplash.com/photo-1617094004303-8efea9cfc1d7" alt="Family Room">
+      <div class="room-info">
+        <h3>Family Room</h3>
+        <p>$150 / Night</p>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📝 Booking Form -->
+  <div class="booking-form">
+    <h2>Book Your Stay</h2>
+    <form id="bookingForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="room">Room Type</label>
+      <select id="room" required>
+        <option value="">Select Room</option>
+        <option>Deluxe Room</option>
+        <option>Suite Room</option>
+        <option>Family Room</option>
+      </select>
+
+      <label for="checkin">Check-in Date</label>
+      <input type="date" id="checkin" required>
+
+      <label for="checkout">Check-out Date</label>
+      <input type="date" id="checkout" required>
+
+      <button type="submit" class="submit-btn">Confirm Booking</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Garden Inn Hotel 🌸 | All Rights Reserved
+  </footer>
+
+  <script>
+    // 🌻 JavaScript for Booking Confirmation
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const room = document.getElementById('room').value;
+      alert(`Thank you, ${name}! Your ${room} has been booked at Garden Inn Hotel 🌿`);
+      this.reset();
+    });
+
+    // Add event for "Book Now" buttons
+    document.querySelectorAll('.book-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        window.scrollTo({ top: document.querySelector('.booking-form').offsetTop, behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>

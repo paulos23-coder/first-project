@@ -1,0 +1,17 @@
+body{
+    background-color:palegreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bt1{
+    background-color: blue;
+    border: none;
+     border-radius: 20px;
+     transform: 0.3s;
+     color: white;
+     cursor: pointer;
+}
+input{
+    cursor: pointer;
+}

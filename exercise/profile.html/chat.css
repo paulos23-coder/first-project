@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #222;
+}
+
+/* Navbar */
+header {
+    background: #333;
+    padding: 15px 0;
+}
+nav {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .logo {
+    color: #fff;
+    font-size: 24px;
+}
+nav ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+nav ul li a:hover {
+    color: #ffb300;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background: url("https://images.unsplash.com/photo-1518770660439-4636190af475") center/cover no-repeat;
+    color: white;
+}
+.hero h1 {
+    font-size: 48px;
+}
+.hero span {
+    color: #ffb300;
+}
+.hero .btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ffb300;
+    color: #111;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.hero .btn:hover {
+    background: #ff9f00;
+}
+
+/* About */
+.about, .skills, .projects, .contact {
+    width: 85%;
+    margin: 80px auto;
+    text-align: center;
+}
+.about p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Skills */
+.skill-box span {
+    display: inline-block;
+    margin: 8px;
+    background: #333;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+.project-card {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+}
+.project-card a {
+    margin-top: 10px;
+    display: inline-block;
+    text-decoration: none;
+    color: #ffb300;
+}
+
+/* Contact */
+.contact .btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #333;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.contact .btn:hover {
+    background: #111;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    padding: 15px;
+    color: white;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media(max-width: 800px) {
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
